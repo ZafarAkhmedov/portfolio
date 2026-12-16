@@ -52,6 +52,7 @@ const T = {
   contactLead: ['Ilmiy hamkorlik, konferensiya taklifi yoki savollar bo‘yicha xabar qoldiring.', 'Оставьте сообщение о научном сотрудничестве, приглашении на конференцию или задайте вопрос.', 'Send a message about research collaboration, conference invitations or any questions.'],
   addrLabel: ['Manzil', 'Адрес', 'Location'],
   phoneLabel: ['Telefon', 'Телефон', 'Phone'],
+  saveContact: ['Kontaktni saqlash', 'Сохранить контакт', 'Save contact'],
   qrTitle: ['Saytni telefonda oching', 'Откройте сайт на телефоне', 'Open the site on your phone'],
   qrText: ['Telefon kamerasini QR kodga qarating.', 'Наведите камеру телефона на QR-код.', 'Point your phone camera at the QR code.'],
   qrDownload: ['QR kodni yuklab olish', 'Скачать QR-код', 'Download the QR code'],

@@ -136,6 +136,9 @@ h3 { font-size: 21px; line-height: 1.35; font-weight: 600; }
 .contact dl > div { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid rgba(255, 255, 255, .16); }
 .contact dt { color: var(--on-navy); }
 .contact dd { overflow-wrap: anywhere; }
+.tg { display: flex; align-items: center; gap: 8px; align-self: start; }
+.tg svg { flex: 0 0 20px; }
+.save { margin-top: 20px; }
 .qr { display: flex; align-items: center; gap: 20px; margin-top: 24px; }
 .qr img { flex: 0 0 132px; border-radius: 8px; background: #fff; }
 .qr p { color: var(--on-navy); font-size: 14px; margin: 4px 0 8px; }
@@ -197,6 +200,7 @@ h3 { font-size: 21px; line-height: 1.35; font-weight: 600; }
   .hero .lead, .hero .overline, .topics, .contact .lead, .contact dt { color: var(--ink); }
   .contact .lead, .qr p, .qr a { display: none; }
   .qr b { color: var(--ink); }
+  .save { display: none; }
   .qr { break-inside: avoid; }
   .hero__row { flex-direction: row; align-items: flex-start; gap: 24px; }
   .portrait { flex: 0 0 140px; margin: 0; order: -1; }
