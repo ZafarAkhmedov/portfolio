@@ -47,7 +47,8 @@ const T = {
   paper: ['Tezis', 'Тезис', 'Paper'],
   showAll: ['Barcha ishlarni ko‘rish', 'Смотреть все работы', 'View all works'],
   showLess: ['Yig‘ish', 'Свернуть', 'Show less'],
-  openDoi: ['Maqolani ochish (DOI)', 'Открыть статью (DOI)', 'Open article (DOI)'],
+  thesis: ['Dissertatsiya', 'Диссертация', 'Thesis'],
+  openDoi: ['Ishni ochish', 'Открыть работу', 'Open the work'],
   contactTitle: ['Hamkorlik uchun yozing', 'Напишите для сотрудничества', 'Let’s work together'],
   contactLead: ['Ilmiy hamkorlik, konferensiya taklifi yoki savollar bo‘yicha xabar qoldiring.', 'Оставьте сообщение о научном сотрудничестве, приглашении на конференцию или задайте вопрос.', 'Send a message about research collaboration, conference invitations or any questions.'],
   addrLabel: ['Manzil', 'Адрес', 'Location'],
@@ -118,6 +119,7 @@ const withPages = (names, range) => names.map((n, i) => `${n} · ${pages(range)[
 
 // Tartib: dastlabki to'rttasi bosh sahifada ko'rinadi
 const WORKS = [
+  { type: 'article', year: 2026, lang: inUz, title: ['Davlat budjeti daromadlarini shakllantirishda bilvosita soliqlarning o‘rni va ahamiyati', 'Роль и значение косвенных налогов в формировании доходов государственного бюджета', 'The role and importance of indirect taxes in forming state budget revenues'], source: ['D. Ibodova bilan hammualliflikda · «Moliyachi ma’lumotnomasi» · №11(179), 11–19-betlar', 'В соавторстве с Д. Ибодовой · «Moliyachi ma’lumotnomasi» · №11(179), с. 11–19', 'With D. Ibodova · Moliyachi ma’lumotnomasi · No. 11(179), pp. 11–19'] },
   { type: 'article', year: 2026, lang: inEn, title: same('Entrepreneurship-supporting tax mechanisms and regional economic development: evidence from Uzbekistan'), source: withVolume('Modern American Journal of Education and Learning · ISSN 2996-5128', 4, 3) },
   { type: 'article', year: 2026, lang: inEn, title: same('Factors influencing tax evasion among taxpayers in Uzbekistan: an empirical analysis'), source: withVolume('Modern American Journal of Business, Economics, and Entrepreneurship · ISSN 3067-7203', 2, 1) },
   { type: 'paper', year: 2026, lang: inUz, title: ['Ziyorat turizmi va hududiy rivojlanish: soliq mexanizmlari asosida barqaror iqtisodiy o‘sishni ta’minlash', 'Паломнический туризм и региональное развитие: обеспечение устойчивого экономического роста на основе налоговых механизмов', 'Pilgrimage tourism and regional development: sustaining economic growth through tax mechanisms'], source: withPages(['Xalqaro ilmiy-amaliy konferensiya to‘plami', 'Сборник международной научно-практической конференции', 'International research conference proceedings'], '14–20') },
@@ -132,6 +134,9 @@ const WORKS = [
   { type: 'paper', year: 2019, lang: inUz, title: ['O‘zbekiston soliq tizimida blokcheyn texnologiyalaridan foydalanishning afzalliklari', 'Преимущества использования технологии блокчейн в налоговой системе Узбекистана', 'Advantages of blockchain technology in Uzbekistan’s tax system'], source: withPages(['Davlat boshqaruvida raqamlashtirish — respublika konferensiyasi', 'Республиканская конференция «Цифровизация в государственном управлении»', 'National conference on digitalisation in public administration'], '3–7') },
   { type: 'paper', year: 2019, lang: inUz, title: ['Soliq siyosatini takomillashtirish konsepsiyasi: muammo va yechimlar', 'Концепция совершенствования налоговой политики: проблемы и решения', 'The concept for improving tax policy: problems and solutions'], source: withPages(['Respublika ilmiy onlayn konferensiyasi', 'Республиканская научная онлайн-конференция', 'National online research conference'], '51–55') },
   { type: 'paper', year: null, lang: inUz, title: ['Hududlarning iqtisodiy rivojlanishini ta’minlashda tadbirkorlikni qo‘llab-quvvatlashga qaratilgan soliq mexanizmlarini takomillashtirish', 'Совершенствование налоговых механизмов поддержки предпринимательства для экономического развития регионов', 'Improving tax mechanisms that support entrepreneurship for regional development'], source: join(['Xalqaro onlayn konferensiya', 'Международная онлайн-конференция', 'International online conference'], 'incop.org') },
+  { type: 'paper', year: 2022, lang: inUz, title: ['Soliq salohiyatini baholash mamlakat soliq siyosati samaradorligini oshiradi', 'Оценка налогового потенциала повышает эффективность налоговой политики страны', 'Assessing tax potential improves the effectiveness of national tax policy'], source: withPages(['«O‘zbekistonning taraqqiyot strategiyasi» — respublika konferensiyasi', 'Республиканская конференция «Стратегия развития Узбекистана»', 'National conference on Uzbekistan’s development strategy'], '85–89') },
+  { type: 'paper', year: 2018, lang: inUz, title: ['Mirobod tumanida soliqlarni undirish holati: muammo va yechimlar', 'Состояние сбора налогов в Мирабадском районе: проблемы и решения', 'Tax collection in Mirabad district: problems and solutions'], source: withPages(['Harakatlar strategiyasi bo‘yicha xalqaro konferensiya', 'Международная конференция по Стратегии действий', 'International conference on the Action Strategy'], '273–274') },
+  { type: 'thesis', year: 2024, lang: inEn, url: 'https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=DIKO0016955054', title: same('Causes of tax evasion in Uzbekistan and the Korean experience in eliminating it'), source: ['Koreya universiteti, Xalqaro tadqiqotlar oliy maktabi', 'Университет Корё, Высшая школа международных исследований', 'Korea University, Graduate School of International Studies'] },
 ];
 
 const LANGS = ['uz', 'ru', 'en'];
